@@ -11,6 +11,6 @@ on:
 jobs:
   runs-build:
     name: Call reusable workflow
-    uses: mantamey/node-build-template/.github/workflows/node-build-template.yml@main
+    uses: mantamey/node-template/.github/workflows/node-build-template.yml@main
     with:
       node-version: '20'
