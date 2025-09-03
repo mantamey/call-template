@@ -1,1 +1,16 @@
 
+name: Main CI workflow
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  runs-build:
+    name: Call reusable workflow
+    uses: mantamey/node-build-template/.github/workflows/node-build-template.yml@main
+    with:
+      node-version: '20'
